@@ -1,0 +1,19 @@
+{
+    "name": "FroggyGames.Soulforge.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:20ae530db40a401479816d11611014b9",
+        "GUID:ac6605cb9083e7b4dbbb63fed0f027b8"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "com.froggygames.soulforge",
+  "displayName": "Froggy Games Soulforge",
+  "version": "0.0.1",
+  "unity": "6000.0",
+  "unityRelease": "30f1",
+  "description": "Froggy Games RPG Library",
+  "keywords": [
+    "froggy",
+    "games",
+    "soulforge",
+    "froggy games",
+    "froggy games soulforge"
+  ],
+  "author": {
+    "name": "Froggy Games"
+  },
+  "type": "library"
+}
